@@ -3,14 +3,14 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <div className="relative min-h-screen">
+    <div className="relative min-h-screen text-white">
       <div className="fixed inset-0 w-full">
         <Image
           src="/stars.webp"
           alt="background image"
           fill
           priority={true}
-          className="object-cover"
+          className="object-cover brightness-50"
         />
       </div>
       <Header />
@@ -31,38 +31,13 @@ export default function About() {
             />
             <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
           </div>
-          <div className="text-base text-center w-xl sm:w-5/6 break-all">
-            山と海に囲まれた長崎という地で25年間生まれ育つ。大学では薬学を専攻。大学卒業後、新卒の採用支援事業を行う企業で営業を経験後、小規模なweb開発会社でITエンジニアとしてのキャリアをスタート。現在エンジニア歴は5年目。フリーランスエンジニアとして活動中。
-          </div>
-          <div className="text-base text-center w-xl sm:w-5/6 break-all mt-4">
-            React / Next.js / Laravel / Ruby on Rails / React Native
-            などを中心に、フロントエンド・バックエンド・モバイルの実装から、設計・技術選定・チーム支援まで幅広く対応できるエンジニアです。
-          </div>
-          <div className="text-base text-center w-xl sm:w-5/6 break-all mt-4">
-            特に「ドキュメントが整っていない」「誰が進めるか曖昧な」状態のプロジェクトにおいて、コードと会話を通じて、状況を整理し、チームが動ける状態に持っていくことを得意としています。
-          </div>
-          <div className="text-xl sm:text-2xl font-bold text-center w-xl sm:w-5/6 break-all mt-8">
-            これまでの主な役割
-          </div>
-          <div className="w-xl sm:w-5/6 text-center">
-            <ul className="list-disc text-left inline-block">
-              <li>
-                技術的負債を抱えた既存プロダクトのリプレイス方針立案と実装リード
-              </li>
-              <li>
-                仕様が存在しない既存コードのリバースエンジニアリングと要件整理
-              </li>
-              <li>
-                新規参画者のオンボーディング・チケット分割・開発環境の整備
-              </li>
-              <li>
-                WebアプリからWebViewアプリ化の技術調査・アーキテクチャ検討
-              </li>
-              <li>チーム内レビュー・開発効率向上施策の推進</li>
-            </ul>
-          </div>
-          <div className="text-base text-center w-xl sm:w-5/6 break-all mt-4">
-            プロダクトやチームの成功を第一に考え、「この人がいるとプロジェクトが止まらない」と思っていただけるような動き方を大切にしています。技術力だけではなく、チームやプロダクトを前に進める力を活かし、より良い体験を生み出すことを目指しています。
+
+          <div className="max-w-2xl space-y-5 leading-8">
+            <p>長崎で生まれ育ち、大学では薬学を専攻しました。新卒採用を支援する会社で営業を経験し、2020年にエンジニアへ転身。受託開発、医療サービスの開発を経て、六然システムを立ち上げました。</p>
+            <p>現在はHRTech事業で20名を超えるエンジニア組織の技術リードを務めています。開発プロジェクトの推進に加え、採用や育成、評価設計にも携わっています。</p>
+            <h2 className="pt-5 text-xl font-bold">仕事で大切にしていること</h2>
+            <p>自分がいなくてもチームがうまく回り始めたときに、一番やりがいを感じます。誰が進めるか決まっていない課題は自分から拾い、メンバーに仕事を任せるときには、進め方を決める権限も一緒に渡すようにしています。</p>
+            <p>これからは、利用者の声を聞き、何をつくり、どう届けるかを考えるところから関わりたいです。営業と開発の両方で得た経験を、プロダクトと組織の成長に活かしていきます。</p>
           </div>
           <div className="text-xl sm:text-2xl font-bold text-center w-xl sm:w-5/6 break-all mt-8">
             趣味

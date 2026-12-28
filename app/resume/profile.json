@@ -1,0 +1,23 @@
+{
+  "summary": "2020年からWeb・モバイル開発に携わり、現在はHRTech事業で20名を超えるエンジニア組織の技術リードを担当しています。最大3案件に並行して関わり、うち1件は開発PjMとして要件定義からリリースまでを完遂しました。",
+  "projects": [
+    ["開発推進とプロダクト改善", "開発計画を立て、事業・デザイン・開発の各担当と仕様や役割を調整。デザイン工数が不足した際には、既存のデザインシステムで対応できる画面を開発側で引き取る案を提示しました。既存サービスではPdM業務の一部を担い、使い勝手を改善する施策を検討・実装しました。"],
+    ["チームづくりと採用", "設計を任せられるメンバーには判断も委ね、新規参画者には作業を小さく分けてレビューで支援しました。3案件とも、私が日々の実装や個別の指示に入らずに進む体制を整えました。1on1、評価設計、採用戦略、書類選考、一次面接も担当しています。"],
+    ["求人サイトの刷新とアプリ開発", "既存コードから仕様を整理し、関係者に確認。WebViewで既存画面を活用しながら段階的に刷新する方針を立て、Next.jsの開発基盤を設計・実装しました。AWSの構成はTerraformで管理し、ログ監視にはNew Relicを使用しています。"]
+  ],
+  "history": [
+    ["2026.04", "HRTech事業会社で正社員として勤務。テックリードと開発PjMを兼務"],
+    ["2025.06", "個人向けサービスのバックエンド開発に参画"],
+    ["2025.03", "六然システム代表として独立。求人サイトとモバイルアプリの開発に参画"],
+    ["2022.11", "医療系ITベンチャーに入社。オンライン診療・臨床研究支援サービスを開発"],
+    ["2020.09", "システム開発会社に入社。勤怠管理や企業間マッチングなどのWebサービスを開発"]
+  ],
+  "skills": [
+    ["フロントエンド", "TypeScript / JavaScript / React / Next.js / Vue.js / Redux / Recoil / Jotai / Tailwind CSS / HTML / CSS"],
+    ["バックエンド", "Go / Ruby on Rails / PHP / Laravel / Node.js / Express / MySQL / DynamoDB"],
+    ["モバイル", "React Native / Flutter / WebView"],
+    ["クラウド", "AWS（EC2、ECS、S3、Lambda、RDS、CloudFront、Amplify、Cognito、Athena、Glue）/ Terraform / Serverless Framework"],
+    ["開発・運用", "Git / Docker / GitHub Actions / CircleCI / Playwright / Jest / CloudWatch / New Relic / Mackerel"]
+  ],
+  "certifications": ["情報処理安全確保支援士試験 合格", "応用情報技術者試験 合格", "AWS Certified Solutions Architect – Associate", "AWS Certified Developer – Associate", "2級ファイナンシャル・プランニング技能士", "日商簿記検定2級"]
+}

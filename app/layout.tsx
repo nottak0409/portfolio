@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
 	title: "rikuzen portfolio",
-	description: "六然システム代表 野田のポートフォリオサイトです",
+	description: "野田のポートフォリオ。HRTechの技術リード、プロジェクト推進、開発組織づくりの実績と職務経歴。",
 };
 
 export default function RootLayout({

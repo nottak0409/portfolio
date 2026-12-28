@@ -1,118 +1,49 @@
 import Header from "../header";
-import Image from "next/image";
+import profile from "./profile.json";
 
 export default function Resume() {
   return (
-    <div className="relative min-h-screen">
-      <div className="fixed inset-0 w-full">
-        <Image
-          src="/stars.webp"
-          alt="background image"
-          fill
-          priority={true}
-          className="object-cover"
-        />
-      </div>
+    <div className="relative min-h-screen text-white">
+      <div className="fixed inset-0 bg-[url('/stars.webp')] bg-cover bg-center brightness-[.32]" />
       <Header />
-      <div className="relative pt-28 min-h-screen p-8 gap-16 font-[family-name:var(--font-geist-sans)]">
-        <main className="flex flex-col gap-4 row-start-2 items-center z-10">
-          <div className="text-xl sm:text-2xl font-bold text-center sm:text-center w-full">
-            職務経歴
-          </div>
-          <div className="text-base text-center sm:text-center w-xl break-all">
-            <ul>
-              <li>2020年9月 ~ 2022年10月 10名程度のシステム開発会社 正社員</li>
-              <li>2022年11月 ~ 2025年1月 医療系のITベンチャー企業 正社員</li>
-              <li>2025年3月 ~ 六然システム代表 フリーランスエンジニア</li>
-              <li>
-                2025年3月 ~ HRTech系の事業会社 フロントエンド/モバイルエンジニア
-                チームリーダー
-              </li>
-              <li>2025年6月 ~ ToC系の事業会社 バックエンドエンジニア</li>
-            </ul>
-          </div>
-          <div className="text-xl sm:text-2xl font-bold text-center w-xl break-all">
-            スキル
-          </div>
-          <details className="w-full text-center">
-            <summary className="text-lg font-bold cursor-pointer">
-              フロントエンド
-            </summary>
-            <ul className="pl-4">
-              <li>HTML/CSS/JavaScript 5年</li>
-              <li>TypeScript 4年</li>
-              <li>React 4年</li>
-              <li>Redux 3年</li>
-              <li>Recoil 半年</li>
-              <li>Vue.js(2系) 1年</li>
-              <li>Next.js 1年</li>
-            </ul>
-          </details>
-          <details className="w-full text-center">
-            <summary className="text-lg font-bold cursor-pointer">
-              バックエンド
-            </summary>
-            <ul className="pl-4">
-              <li>PHP 2年半</li>
-              <li>Ruby 3年</li>
-              <li>Laravel 2年</li>
-              <li>Ruby on Rails 3年</li>
-              <li>Node.js 3年</li>
-              <li>express.js 1年</li>
-              <li>Go 業務外で学習</li>
-              <li>Rust 業務外で学習</li>
-            </ul>
-          </details>
-          <details className="w-full text-center">
-            <summary className="text-lg font-bold cursor-pointer">
-              モバイル
-            </summary>
-            <ul className="pl-4">
-              <li>React Native 1年半</li>
-              <li>Flutter 1年</li>
-            </ul>
-          </details>
-          <details className="w-full text-center">
-            <summary className="text-lg font-bold cursor-pointer">
-              その他
-            </summary>
-            <ul className="pl-4">
-              <li>Git 5年</li>
-              <li>GithubActions 3年</li>
-              <li>CircleCI 1年</li>
-              <li>Terraform 業務内で少々</li>
-              <li>Serverless 業務内で少々</li>
-              <li>
-                AWS EC2/ECS/CloudFront/S3/RDS/Lambda/CloudWatch 業務内で少々
-              </li>
-              <li>AWS Amplify/Cognito/Lambda/CloudWatch 業務内で少々</li>
-              <li>Mackerel 業務内で少々</li>
-              <li>Docker 2年</li>
-              <li>デザインシステム構築 0⇨1の担当経験あり</li>
-              <li>ピープルマネジメント経験あり</li>
-              <li>チームリーダー経験あり</li>
-              <li>外部折衝経験あり</li>
-            </ul>
-          </details>
-          <div className="text-xl sm:text-2xl font-bold text-center w-xl break-all mt-8">
-            資格
-          </div>
-          <div className="text-base text-center w-xl break-all">
-            <ul>
-              <li>情報処理安全確保支援士試験合格</li>
-              <li>応用情報技術者試験合格</li>
-              <li>日商簿記2級</li>
-              <li>FP2級</li>
-            </ul>
-          </div>
-          <div className="text-xl sm:text-2xl font-bold text-center w-xl break-all mt-8">
-            <a href="/resume.pdf" download className="hover:underline">
-              詳細な職務経歴書はこちら
-            </a>
-          </div>
-        </main>
-      </div>
+      <main className="relative mx-auto max-w-3xl space-y-12 px-6 pb-24 pt-32 leading-8">
+        <section className="space-y-5">
+          <p className="text-sm tracking-widest text-sky-200">NODA TAKUMA / RESUME</p>
+          <h1 className="text-3xl font-bold">職務経歴</h1>
+          <p>{profile.summary}</p>
+          <a href="/resume.pdf" download className="inline-block rounded-full border border-sky-200/60 px-5 py-2 text-sm hover:bg-white/10">
+            職務経歴書をダウンロード（PDF）
+          </a>
+        </section>
+        <section className="space-y-6">
+          <h2 className="text-2xl font-bold">主な実績</h2>
+          {profile.projects.map(([title, text]) => (
+            <article key={title}>
+              <h3 className="mb-2 text-lg font-bold text-sky-200">{title}</h3>
+              <p>{text}</p>
+            </article>
+          ))}
+        </section>
+        {[{ title: "経歴", rows: profile.history }, { title: "技術スタック", rows: profile.skills }].map(({title, rows}) => (
+          <section key={title}>
+            <h2 className="mb-4 text-2xl font-bold">{title}</h2>
+            <dl className="divide-y divide-white/20">
+              {rows.map(([label, value]) => (
+                <div key={label} className="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]">
+                  <dt className="font-medium text-sky-200">{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ))}
+        <section>
+          <h2 className="mb-4 text-2xl font-bold">資格・試験合格</h2>
+          <ul className="list-disc space-y-1 pl-5 marker:text-sky-200">
+            {profile.certifications.map(item => <li key={item}>{item}</li>)}
+          </ul>
+        </section>
+      </main>
     </div>
   );
 }
-
