@@ -20,7 +20,7 @@ export default function Home() {
 						Noda Takuma
 					</div>
 					<div className="text-xl sm:text-2xl font-bold text-center sm:text-center w-full z-10">
-						Tech Lead / Project Manager
+						Tech Lead / Product Manager
 					</div>
 					<div className="flex gap-4 items-center justify-center flex-col sm:flex-row w-full z-10 mt-8">
 						<a
